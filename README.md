@@ -25,11 +25,15 @@ A backend management system developed for AutoXpress Uganda Ltd to digitise inve
 
 **Technologies:** Java, Spring Boot, Spring Data JPA, MySQL.
 
+[View Repository](https://github.com/Ash-Raissa/autoxpress)
+
 ### Young4ChickS – Urban Brooder Management System
 
 A web application developed for an urban brooder targeting young people aged 18–30, with a focus on supporting wealth creation and economic participation.
 
 **Technologies:** JavaScript, Node.js, MongoDB, Pug.
+
+[View Repository](https://github.com/Ash-Raissa/Young4ChickS-project)
 
 ### Karibu Groceries Ltd – Produce Management System
 
@@ -37,14 +41,10 @@ A produce management system designed to digitise procurement, inventory and sale
 
 **Technologies:** HTML, CSS, JavaScript, Node.js, MongoDB.
 
-## Currently Learning
-
-- Strengthening my Java and Spring Boot skills.
-- Improving my understanding of software architecture and database management.
-- Expanding my full stack development skills through practical projects.
+[View Repository](https://github.com/Ash-Raissa/KGL-final-project)
 
 ## Let's Connect
 
 - **GitHub:** [Ash-Raissa](https://github.com/Ash-Raissa)
-- LinkedIn: [Raissa Bavurhe](https://www.linkedin.com/in/ra%C3%AFssa-bavurhe-093831327/)
+- **LinkedIn:** [Raissa Bavurhe](https://www.linkedin.com/in/ra%C3%AFssa-bavurhe-093831327/)
 
