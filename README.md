@@ -1,56 +1,50 @@
-# Hi, I'm Raissa Bavurhe 👋
+# Hi, I'm Raissa Bavurhe
 
-### Junior Full-Stack Developer | Java | JavaScript
+### Junior Full Stack Developer | Java & JavaScript
 
-I'm a junior software developer passionate about building practical software solutions and continuously improving my technical skills.
+I'm a junior developer with experience building web applications and backend systems. I enjoy solving practical problems through software development and continuously improving my technical skills.
 
-I enjoy working on both frontend and backend development, turning ideas into functional applications and learning through hands-on projects.
+## About Me
 
-### 🛠️ Technologies & Tools
+- I work with Java, JavaScript and Node.js.
+- I have experience developing backend applications using Spring Boot and database-driven applications using MongoDB.
+- I'm interested in backend development, full stack development and software engineering.
+- I enjoy learning new technologies and applying them through practical projects.
 
-**Programming Languages**
-- JavaScript
-- HTML5
-- CSS3
-- Java
+## Technologies & Tools
 
-**Frameworks & Technologies**
-- Spring Boot
-- Node.js
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,spring,js,nodejs,html,css,mysql,mongodb,git,github" />
+</p>
 
-**Databases**
-- MySQL
-- MongoDB
+## Featured Projects
 
-**Tools**
-- Git
-- GitHub
-- IntelliJ IDEA
-- Visual Studio Code
+### AutoXpress – Inventory & Sales Management System
 
-### 🚀 Featured Projects
+A backend management system developed for AutoXpress Uganda Ltd to digitise inventory, imported stock, sales, customer payments and tyre clinic services.
 
-**AutoXpress**
-- A backend application for managing inventory, sales and tyre clinic services.
-- Built with Java, Spring Boot and MySQL.
+**Technologies:** Java, Spring Boot, Spring Data JPA, MySQL.
 
-**Young4Chicks**
-- A web development project built using JavaScript and Node.js.
+### Young4ChickS – Urban Brooder Management System
 
-**Karibu Groceries**
-- A web application project built using JavaScript and Node.js.
+A web application developed for an urban brooder targeting young people aged 18–30, with a focus on supporting wealth creation and economic participation.
 
-### 🌱 Currently Learning
+**Technologies:** JavaScript, Node.js, MongoDB, Pug.
 
-- Advanced Java programming
-- Spring Boot and REST APIs
-- Database management
-- Software development best practices
+### Karibu Groceries Ltd – Produce Management System
 
-### 🤝 Let's Connect
+A produce management system designed to digitise procurement, inventory and sales operations across two business branches.
 
-I'm always interested in learning, collaborating and connecting with other developers.
+**Technologies:** HTML, CSS, JavaScript, Node.js, MongoDB.
 
-- GitHub: [Ash-Raissa](https://github.com/Ash-Raissa)
+## Currently Learning
+
+- Strengthening my Java and Spring Boot skills.
+- Improving my understanding of software architecture and database management.
+- Expanding my full stack development skills through practical projects.
+
+## Let's Connect
+
+- **GitHub:** [Ash-Raissa](https://github.com/Ash-Raissa)
 - LinkedIn: [Raissa Bavurhe](https://www.linkedin.com/in/ra%C3%AFssa-bavurhe-093831327/)
 
