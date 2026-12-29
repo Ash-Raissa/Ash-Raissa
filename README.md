@@ -1,6 +1,3 @@
-<p align="center">
-  <img src="./banner.jpg" width="100%" alt="Raissa Bavurhe - Junior Full Stack Developer">
-</p>
 # Hi, I'm Raissa Bavurhe
 
 ### Junior Full Stack Developer | Java & JavaScript
