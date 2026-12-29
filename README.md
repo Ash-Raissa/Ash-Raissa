@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="./raissa-github-profile-banner.png" width="100%" alt="Raissa Bavurhe - Junior Full Stack Developer">
+</p>
 # Hi, I'm Raissa Bavurhe
 
 ### Junior Full Stack Developer | Java & JavaScript
